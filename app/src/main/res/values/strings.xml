@@ -1,0 +1,18 @@
+<resources>
+    <string name="app_name">Branch Messaging</string>
+    <string name="login_title">Welcome to Branch</string>
+    <string name="email_label">Email</string>
+    <string name="password_label">Password</string>
+    <string name="login_button">Login</string>
+    <string name="conversations_title">Conversations</string>
+    <string name="send_message">Send message</string>
+    <string name="type_message">Type a message...</string>
+    <string name="refresh">Refresh</string>
+    <string name="logout">Logout</string>
+    <string name="error_invalid_credentials">Invalid credentials. Please try again.</string>
+    <string name="error_network">Network error. Please check your connection.</string>
+    <string name="error_generic">Something went wrong. Please try again.</string>
+    <string name="empty_conversations">No conversations yet</string>
+    <string name="you">You</string>
+    <string name="customer">Customer</string>
+</resources>
